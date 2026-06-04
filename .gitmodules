@@ -5,7 +5,7 @@
 [submodule "esqlabsR"]
 	path = esqlabsR
 	url = https://github.com/esqLABS/esqlabsR
-	branch = additional-repos-osp-universe
+	branch = v5.7.0
 [submodule "osp.snapshots"]
 	path = osp.snapshots
 	url = https://github.com/esqLABS/osp.snapshots
