@@ -1,10 +1,10 @@
 [
   {
-    "package": "osp.snapshots",
+    "package": "esqlabsR",
     "releasetag": true
   },
   {
-    "package": "ESQivive",
+    "package": "osp.snapshots",
     "releasetag": true
   }
 ]
